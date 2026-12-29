@@ -303,7 +303,7 @@ def main():
         print(f"Jeda >= {JEDA_SESI_MENIT} menit (pemisah)  : {gap_ge_thr} ({gap_ge_thr / n_gaps * 100:.1f}%)")
 
     print()
-    print("=== TABEL FREKUENSI HARIAN (SIAP HITUNG MANUAL) ===")
+    print("=== TABEL FREKUENSI HARIAN ===")
     print(f"{'k':>3} {'f_k (hari)':>12} {'proporsi':>10} {'k * f_k':>10}")
     for r in freq_rows:
         print(f"{r['k']:>3} {r['frekuensi_hari']:>12} {r['proporsi_aktual']:>10.4f} {r['k_kali_frekuensi']:>10}")
